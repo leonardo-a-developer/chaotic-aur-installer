@@ -1,5 +1,5 @@
 #!/usr/bin/bash
-echo "=== Olá,Bem vindo ao Chaotic-AUR Installer, (The greatest Arch User By The Way that's ever lived, e usuário de AUR kkkk) ==="
+echo "=== Olá,Bem vindo ao Chaotic-AUR Installer, (Feito por um The greatest Arch User By The Way that's ever lived, e usuário de AUR kkkk) ==="
 sleep 1.0
 # CANCELE SE TU TÁ EM OUTRA DISTRO SEM SER ARCH OU ARCH-BASED PQ TU VAI RODAR ATOA
 read -rp "O Pacman é um comedor de sudo, ele vai pedir, não importa. Vai querer? [S/n]" resposta
