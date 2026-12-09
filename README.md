@@ -7,6 +7,6 @@ ele tem um code um pouquinho complexo ***(TANTO QUE EU ESQUECI UM FI E DEU ERRO)
 
 no caso, sudo pacman-key --recv-key 30565138878AEB --keyserver keyserver.ubuntu.com
 
-sudo pacman-key --lsign-key 3056513887B8AEB (se vc viu o repo antes, eu tô arrumando isso dia 08/12/26n um mísero B na key)
+sudo pacman-key --lsign-key 3056513887B8AEB (se vc viu o repo antes, eu tô arrumando isso dia 08/12/26 um mísero B na key)
 
 Se tu quiser, são esses comandos.
